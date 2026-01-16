@@ -1,0 +1,12 @@
+{
+  "appTitle": "PulseNews",
+  "idlePrompt": "Enter a topic and tap Search",
+  "searchHint": "Type a topic",
+  "searchHelper": "Example: tech, sports, economy",
+  "search": "Search",
+  "newsNotFound": "No news found",
+  "linkUnavailable": "Link unavailable",
+  "errorLoading": "Loading error",
+  "source": "Source",
+  "retry": "Retry"
+}

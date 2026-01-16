@@ -1,0 +1,12 @@
+{
+  "appTitle": "PulseNews",
+  "idlePrompt": "Введите тему и нажмите Поиск",
+  "searchHint": "Введите тему",
+  "searchHelper": "Например: технологии, спорт, экономика",
+  "search": "Поиск",
+  "newsNotFound": "Новости не найдены",
+  "linkUnavailable": "Ссылка недоступна",
+  "errorLoading": "Ошибка загрузки",
+  "source": "Источник",
+  "retry": "Повторить"
+}
